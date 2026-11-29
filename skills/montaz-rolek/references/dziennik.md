@@ -398,3 +398,11 @@ Brak danych. Format wpisu: data publikacji, projekt, średni czas oglądania, % 
 - Plansza końcowa na kontach PerfOS: standard PerfOS (glina B5 + rama, bez okręgów) zamiast planszy „zaobserwuj @jakub.derda”; CTA = jego pytanie o pierwszą reklamę w komentarzu.
 - Logo Facebooka i Instagrama w scenie produktu („connect your ad accounts”), nie w haku: w haku byłaby trzecia animacja w 30 s.
 - Ocena Jakuba: (czeka).
+
+## 2026-11-29, PERFOS tura 2: H1 „Oś czasu” i H3 „Furgonetka” (animowane historie z gliny bez lektora, 2 haki × 9:16 i 4:5) + polskie napisy do odc. 1 i 4
+- Zlecenie Media Buyera (zgoda Jakuba): historie czytelne bez dźwięku, napisy niosą narrację. Wariant mieszany: haki A/B i moment „OK” animowane w Kling (6 ujęć, 27 s), reszta to kadry z gliny z płynnym najazdem; 851 kr. Jeden skrypt na 8 wersji (plik `WARIANT`: historia, hak, format), `projekty/PERFOS-T2-historie/`.
+- W kadrach z gliny głowy postaci są w górnym pasie, więc hasło z klatki 0 nie może stać na 300 px: pozycja hasła z pomiaru twarzy (`twarz`) per historia (H1 na środku kadru, H3 w górnym pasie), a etykiety osi czasu nad napisami, nie u góry.
+- Bez głosu czas fraz z progu czytania (0,55 s + 0,3 s/słowo), słowa co 0,13 s; check bez ostrzeżeń.
+- 4:5 z tego samego materiału: wycinek 1080×1350 od 200 px, `strefa.py` z wysokością z `strefa_czasy.json` (pole `H`).
+- Polskie napisy do gotowych odcinków EN: czasy z OCR angielskich pigułek (co 1/8 s), polska pigułka w tym samym stylu nad angielską, szerokość do 690 px (kolumna przycisków od 860 px), ręczne łamanie dłuższych kwestii, krótkie kwestie tej samej postaci łączone, żeby każda stała ≥ próg czytania. Oryginalny dźwięk bez zmian (−16 LUFS), na końcu 2,5 s planszy PerfOS.
+- Ocena Jakuba: (czeka).

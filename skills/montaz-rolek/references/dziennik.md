@@ -319,6 +319,28 @@ Przypisanie po klatce i długości; dwóch rolek z 1:33 i 1:51 nie da się pewni
 - Komentarze to głównie słowo-klucz „rolka” z przypiętego komentarza (mechanizm Social Media Managera, poza montażem).
 - **Wniosek dla montażu:** końcówka musi dać jasny powód, żeby wysłać rolkę dalej albo wejść na profil (np. „to część serii”, „w kolejnej rolce pokażę…”). Na planszy końcowej z „zaobserwuj” dopisek z tym powodem, ale tylko z tego, co Jakub mówi w nagraniu lub scenariuszu: serię wpisuję, gdy rolka naprawdę do niej należy. CTA nie trafia do opisu. Porównania hook A/B i pór będą od 26.11.
 
+### 2026-11-30, tydzień 24–30.11 od Social Media Managera PB (7 rolek z harmonogramu + rolka Jakuba spoza planu)
+Źródło: `/Users/jd/OpenBot/Shared/PersonalBrand/analityka/tydzien-2026-11-30.md` (odczyt 30.11 ok. 10:00, liczby narastająco od publikacji). IG = wyświetlenia tylko IG, bez FB.
+
+| Rolka | Premiera | Hook | IG wyśw. | IG zasięg | IG kom. | IG zapisy | IG wysłania | TikTok | YouTube | FB |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 45 godzin i 3000 zł | 24.11 | jedna wersja | 492 | 296 | 12 | 2 | 0 | — | — | 323 |
+| Kończę call, oferta już czeka | 25.11 19:51 | B | 457 | 302 | 2 | 0 | 1 | 731 | 144 | 293 |
+| AI nie zabierze Ci klientów | 26.11 7:30 | A | 428 | 277 | 1 | 2 | 2 | 683 | 405 | 813 |
+| Przestań tłumaczyć AI, kim jesteś | 27.11 12:00 | A | 501 | 349 | 1 | 0 | 0 | 687 | 1193 | 452 |
+| AI przypomina o fakturach | 28.11 21:00 | A | 395 | 292 | 1 | 1 | 0 | 648 | 190 | 393 |
+| AI masakra spoko genialne | 29.11 18:00 | A | 1087 | 866 | 13 | 17 | 2 | 721 | 250 | 520 |
+| 20 ofert w godzinę (kilka godzin po premierze) | 30.11 7:30 | B | 245 | 178 | 1 | 2 | 0 | 472 | 16 | 15 |
+| „Someone your age…” (Jakub, poza planem, trend z oryginalnym dźwiękiem, nie nasz montaż) | 27.11 16:16 | — | 2507 | 2039 | 1 | 24 | 22 | — | — | 820 |
+
+- **Retencja (TikTok):** średni czas oglądania 3,9–7,2 s, większość widzów odpada po 0:01 na każdej rolce. Najlepiej „AI masakra” (7,2 s, 1,9% do końca, 11 zapisów). Pierwsza sekunda nadal jest głównym miejscem do poprawy.
+- **Format:** ranking „masakra / spoko / genialne” (lista do zapisania) ma najwięcej zapisów i komentarzy z harmonogramu i najdłuższe oglądanie. Reszta rolek stoi na 400–500 wyświetleń IG.
+- **Poza planem:** „Someone your age…” 99,9% od nieobserwujących, 22 wysłania, 7 repostów, ale 1 obserwacja.
+- **Karuzela „Przestań pisać oferty po callu”** (29.11): 648 wyświetleń, 98% od obserwujących, 0 wysłań: brak powodu, żeby ją komuś przesłać.
+- **Poprawka:** poranny odczyt „2,4 tys. z 27.11” dotyczył „Someone your age…”, nie „Przestań tłumaczyć AI, kim jesteś” (501).
+- **Hook A vs B:** brak porównania (25.11 i 30.11 wyszły tylko w hooku B, pozostałe tylko w A).
+- **Wniosek dla montażu:** pierwsza klatka i pierwsza sekunda muszą zatrzymać przewijanie mocniej niż dziś; gdy nagranie na to pozwala, układ „lista / ranking do zapisania” i powód do wysłania dalej. Bez danych o tym, która część pierwszej sekundy zawodzi (krzywej IG per sekunda brak).
+
 Brak danych. Format wpisu: data publikacji, projekt, średni czas oglądania, % obejrzeń do końca, gdzie spada wykres utrzymania (sekunda i co wtedy było na ekranie), wniosek dla montażu.
 
 ## 2026-11-25, C4537_v2 „Kończę call, oferta już czeka” (montaż testowy agenta-montażysty OpenBot, hook A i B, ok. 28 s)

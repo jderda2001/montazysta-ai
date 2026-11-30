@@ -36,6 +36,8 @@ Każdy plik to jedna lekcja albo jeden fakt: kiedy i jak Jakub coś powiedział 
 
 ## Foldery na Macu Jakuba
 
+Agenci OpenBot (Jakub przez COO, 30.11.2026): foldery z `~/Desktop`, `~/Documents` i `~/Downloads` tylko czytają. Surówki kopiują do `/Users/jd/OpenBot/Shared/PersonalBrand/surowki/`, projekty trzymają w swoim folderze w `/Users/jd/OpenBot/Agents/`, eksporty rolek personal brand w `/Users/jd/OpenBot/Shared/PersonalBrand/eksporty/Rolki/`. Projekty C4537_v2, C4538_poprawka, IMG_0720_poprawka i IMG_0720_60 leżą od 30.11.2026 w `/Users/jd/OpenBot/Agents/agent-ba3a2860-0747-4a01-bb73-28dd6542b34f/projekty/`. Szczegóły: `ZASADY.md` i `pamiec/feedback-nic-na-pulpicie.md`.
+
 - `~/Desktop/Montażysta AI/Surówki/nie zmontowane/` → po montażu przenieś do `Surówki/zmontowane/` (za jego zgodą; poprawiaj ścieżki `VIDEO` w projektach).
 - `~/Desktop/Montażysta AI/Nagrania /` (ze spacją na końcu): starsze nagrania z iPhone'a i mikrofonu.
 - `~/Desktop/Montażysta AI/Eksporty/{Rolki, YouTube, Reklamy adGen}/<RRRR-MM-DD Tytuł>/`: gotowe pliki.

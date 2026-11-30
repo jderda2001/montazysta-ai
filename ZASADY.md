@@ -117,6 +117,7 @@ Whisper wygładza zająknięcia, powtórzone zdania i falstarty. Przed oddaniem 
   - `Reklamy adGen/<RRRR-MM-DD Tytuł>/`.
 
   Nic nie zostaje luzem w katalogu głównym. Surowe nagrania leżą tylko w `Nagrania ` (ze spacją na końcu nazwy).
+- **Agenci OpenBot nic nie zapisują na pulpicie (Jakub przez COO, 30.11.2026, nadrzędne wobec ścieżek wyżej):** `~/Desktop` (w tym `~/Desktop/Montażysta AI`), `~/Documents` i `~/Downloads` są dla agentów tylko do odczytu: nie zapisują tam, nie przenoszą między podfolderami (także surówek z `nie zmontowane` i folderów rolek) i nie usuwają. `/tmp` nie służy do kopii, które mają przetrwać. Personal brand: nowe nagranie z `Surówki/nie zmontowane/` kopiuj pojedynczo (`cp -c`, klon APFS bez zajmowania miejsca) do `/Users/jd/OpenBot/Shared/PersonalBrand/surowki/`, projekt zakładaj w folderze agenta w `/Users/jd/OpenBot/` z `VIDEO` na kopię, eksport zapisuj w `/Users/jd/OpenBot/Shared/PersonalBrand/eksporty/Rolki/{Nieopublikowane,Zaplanowane,Opublikowane}/<RRRR-MM-DD Tytuł>/`, pobrane grafiki w `/Users/jd/OpenBot/Shared/PersonalBrand/grafiki/`. Obsłużone nagranie wpisz na listę agenta zamiast przenosić plik. Kopię surówki usuń z OpenBot po zatwierdzonym eksporcie (oryginał zostaje u Jakuba). Szczegóły: `kontekst/pamiec/feedback-nic-na-pulpicie.md`.
 
 ## Wzorcowe projekty
 

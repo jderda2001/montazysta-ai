@@ -428,3 +428,12 @@ Brak danych. Format wpisu: data publikacji, projekt, średni czas oglądania, % 
 - 4:5 z tego samego materiału: wycinek 1080×1350 od 200 px, `strefa.py` z wysokością z `strefa_czasy.json` (pole `H`).
 - Polskie napisy do gotowych odcinków EN: czasy z OCR angielskich pigułek (co 1/8 s), polska pigułka w tym samym stylu nad angielską, szerokość do 690 px (kolumna przycisków od 860 px), ręczne łamanie dłuższych kwestii, krótkie kwestie tej samej postaci łączone, żeby każda stała ≥ próg czytania. Oryginalny dźwięk bez zmian (−16 LUFS), na końcu 2,5 s planszy PerfOS.
 - Ocena Jakuba: (czeka).
+
+## 2026-12-02/03, sesja nagrań 1.12 (Sony 4K 29,97, 4 pliki): rolki 10, 11, 12 i ranking książek, każda w hooku A i B
+- Zlecenie PB Managera (wyjątek od wstrzymania działu, sam montaż, bez publikacji). Scenariusze: dokument „Scenariusze rolek: sesja nagrań 1.12.2026” (13 rolek); w plikach są tylko rolki 10, 11, 12 i ranking spoza scenariuszy. Mapa dubli: `/Users/jd/OpenBot/Shared/PersonalBrand/eksporty/Rolki/mapa-2026-12-01.md`.
+- Nowa zasada z 1.12 w każdej rolce: cicha muzyka lofi pod głosem, tylko z licencją komercyjną. Biblioteka audio YouTube odpada (warunki niejasne dla IG, TikToka i FB). Pixabay Music bez oznaczenia „Content ID Registered” (utwory FASSounds je mają): BLESKSOUND „Lofi Background” i alex-morgan „Lofi Coffee Shop”, dowód licencji w `Shared/PersonalBrand/grafiki/muzyka/LICENCJE.md`. Miks `skrypty/muzyka.py` (ok. −35 LUFS pod głosem, ducking, +4 dB pod planszą).
+- Hooki nienagrane (rolka 11, ranking): A i B różnią się tylko hasłem od klatki 0 i okładką, reszta bit w bit. Rolka 10: drugi hook nie był nagrany, B zaczyna się od „Dosłownie trzy zasady…”.
+- Ranking 8 książek: format „lista do zapisania” (najlepszy w statystykach 24–30.11). Karta książki obok głowy (okładka polskiego wydania, miejsce, tytuł, autor) wchodzi na słowie z numerem.
+- Rolka 12 (OpenBot): hook A „Wydałem ponad 3 tysiące dolarów…”; nowszy zrzut z 2.12 pokazuje 3529,93 USD (szacunek API), więc „ponad” zostaje (decyzja PBM 2.12), okładka „Ponad 3000 $ w tokenach”. Zrzut z dopiskiem „szacunek według cen API” pod hookiem. Render nocą stał przez uśpiony ekran i tryb tła procesów (rozwiązanie w `pipeline.md`, pkt 9), a B trzeba było przebudować całym `odswiez.sh` (pkt 11).
+- Długości ponad scenariusz (rolka 10: 64 s, 11: 59 s, ranking: 65 s, 12: 86/90 s); treści nie dopisywałem, skracałem tylko tyle, ile się dało bez utraty sensu.
+- Ocena Jakuba: (czeka).

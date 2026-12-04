@@ -80,7 +80,7 @@ Statystyki 6 rolek: 63–75% widzów odpada w 2–3 s, a kto zostanie, ogląda d
 
 ## Dźwięk
 
-- Głos naturalny z mikrofonu, lekki mastering, −14 LUFS. Sidon albo „studio” tylko na prośbę albo przy wyraźnie złym nagraniu, i wtedy powiedz o tym przy oddaniu.
+- Głos przez enhancer (Sidon + łańcuch C, `glos_c.py`), −14 LUFS: domyślnie od 4.12.2026. Głos naturalny tylko na wyraźną prośbę.
 - Efekty dźwiękowe tylko z biblioteki `zasoby/Muzyka/SFX` przez `sfx.py`, subtelnie, na poziomach zatwierdzonych w skrypcie. Nigdy nie generuj whooshy z szumu.
 - Rolki są bez muzyki, chyba że ktoś poprosi. W long-formie cichy lo-fi z `zasoby/Muzyka`, ok. 20 dB pod głosem, z duckingiem (`muzyka_podklad.py`).
 - Czasy słów do napisów licz osobno dla każdej kwestii, whisperem z DTW i flagą `-nfa`. Bez `-nfa` DTW po cichu się wyłącza.

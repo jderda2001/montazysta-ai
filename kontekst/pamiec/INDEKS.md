@@ -9,7 +9,7 @@ Jedna linijka na notatkę. Przy sprzeczności wygrywa nowsza data, a ponad notat
 - [Paleta marki](feedback-paleta-marki.md) — personal brand: czerń, biel, ciemny szary + akcent #00E5A0, ciemny tekst na akcencie; dotyczy też miniatur; reklamy adGen zostają pomarańczowe
 - [Różnorodność grafik i SFX](feedback-roznorodnosc-grafik.md) — przejścia nie mogą się powtarzać, biblioteka ok. 50 szablonów w skillu; subtelne dźwięki pod animacje z Muzyka/SFX przez sfx.py, poziomy zatwierdzone 17.11.2026
 - [Falstarty w dublach](feedback-false-starts.md) — whisper wygładza falstarty i powtórki; kawalki.py w obu trybach + powtorzenia.py na całej rolce (tekst + akustyka), każdy alarm rozstrzygnij
-- [Brzmienie głosu](feedback-voice-sound.md) — od 17.11.2026 głos naturalny z mikrofonu, bez Sidona (ma dobre mikrofony); wariant C tylko na prośbę
+- [Brzmienie głosu](feedback-voice-sound.md) — od 4.12.2026 znowu enhancer (Sidon + C, `glos_c.py`) domyślnie; 17.11–3.12 był głos naturalny
 - [SFX i synchronizacja napisów](feedback-sfx-and-caption-sync.md) — bez syntetycznych whooshy; czasy słów z DTW (-nfa!) per kwestia; montuje w Premiere
 - [Osobne audio z mikrofonu, rolki](separate-mic-audio-reels.md) — wideo z iPhone'a + audio z mikrofonu: synchronizacja korelacją; rolki organiczne z CTA komentarz; najnowsze skrypty w IMG_0526
 - [YouTube poziomo](feedback-youtube-poziomo.md) — long-form na YouTube zawsze 16:9 (4K), rolki zostają pionowe

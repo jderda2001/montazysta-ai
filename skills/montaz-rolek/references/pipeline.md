@@ -84,7 +84,13 @@ uv run --no-project --with numpy python3 -I skrypty/sprawdz_sync.py   # dobrze: 
 ```
 
 ## 6. Głos
-**Domyślnie nic tu nie robisz.** Od 17.11.2026 do kompozycji idzie `audio/aroll.wav`, czyli głos z mikrofonu po lekkim masteringu z `aroll.py` (Jakub: „za bardzo używasz voice enhancer AI… bez tego, albo z dużo mniejszym filtrem”). `kontrola_eksportu.py` porównuj wtedy z `audio/aroll.wav`. Poniższe kroki to wariant C, tylko na jego prośbę albo przy złym nagraniu.
+**Domyślnie enhancer (od 4.12.2026).** C liczysz raz na całym nagraniu, więc każde przecięcie i każda wersja (hook A/B) bierze ten sam dźwięk:
+```bash
+ffmpeg -i ZRODLO.MP4 -vn -ac 1 -ar 48000 -c:a pcm_s16le ZRODLO.wav
+uv run --no-project --python 3.12 --with torch --with torchaudio --with transformers --with huggingface_hub --with numpy python -I skrypty/sidon_infer.py ZRODLO.wav ZRODLO_sidon.wav
+uv run --no-project --with numpy python3 -I skrypty/glos_c.py ZRODLO.wav 3.5   # lowshelf wg LTAS, patrz niżej
+```
+`aroll.py` sam bierze `ZRODLO_c.wav` (stała `GLOS_C`, w projekcie wskaż katalog, w którym leży), bez highpass i kompresji. Kamera Sony z mikrofonem krawatowym (sesja 1.12.2026): Sidon nie odchudzał tu dołu (LTAS oryginału i Sidona w pasmach ±1 dB), więc lowshelf 3,5 dB zamiast 7,5. Przy 7,5 dół 60–120 Hz szedł +7 dB względem oryginału. Poniżej starsza droga przez surowe cięcia (`studio.py`), dalej działa.
 
 ```bash
 # surowe cięcia (te same co A-roll, bez obróbki), 16 bit

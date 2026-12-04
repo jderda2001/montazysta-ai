@@ -15,6 +15,11 @@ from pathlib import Path
 P = Path(__file__).resolve().parent.parent
 VIDEO = Path.home() / "Downloads/IMG_0526.mov"
 AUDIO = Path.home() / "Desktop/Montażysta AI/Nagrania /Audio do rolki o Kaji.m4a"
+# Glos przez enhancer (domyslnie od 4.12.2026): wariant C policzony raz na calym nagraniu (glos_c.py) jako plik
+# <zrodlo>_c.wav obok zrodla, ta sama os czasu. Gdy jest, A-roll bierze dzwiek z niego bez highpass i kompresji.
+GLOS_C = AUDIO.with_name(AUDIO.stem + "_c.wav")
+if GLOS_C.exists():
+    AUDIO = GLOS_C
 OUT = P / "aroll"
 OUT.mkdir(exist_ok=True)
 OFFSET = round(json.loads((P / "analiza/sync.json").read_text())["offset"], 4)  # czas_audio = czas_wideo + OFFSET
@@ -188,8 +193,8 @@ def build(edl):
             al.append(f"[a{n_a}]")
             n_a += 1
     vf.append("".join(vl) + f"concat=n={len(vl)}:v=1:a=0[vc]")
-    af.append("".join(al) + f"concat=n={len(al)}:v=0:a=1,highpass=f=70,"
-              "acompressor=threshold=-24dB:ratio=2.5:attack=8:release=120:makeup=1.5[ac]")
+    af.append("".join(al) + f"concat=n={len(al)}:v=0:a=1" + ("[ac]" if AUDIO == GLOS_C else ",highpass=f=70,"
+              "acompressor=threshold=-24dB:ratio=2.5:attack=8:release=120:makeup=1.5[ac]"))
     with tempfile.TemporaryDirectory() as td:
         vtmp, atmp = Path(td) / "v.mp4", Path(td) / "a.wav"
         subprocess.run(vcmd + ["-filter_complex", ";".join(vf), "-map", "[vc]", "-c:v", "libx264", "-preset", "slow",

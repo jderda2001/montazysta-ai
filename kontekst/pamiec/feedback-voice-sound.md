@@ -1,12 +1,14 @@
 ---
 name: feedback-voice-sound
-description: "Brzmienie głosu w filmach — od 17.11.2026 naturalny głos z mikrofonu, bez AI (Sidon) albo z dużo mniejszym filtrem; wariant C tylko na prośbę"
+description: "Brzmienie głosu w filmach — od 4.12.2026 znowu enhancer (Sidon + łańcuch C) domyślnie; 17.11-3.12 był głos naturalny"
 metadata:
   node_type: memory
   type: feedback
   originSessionId: a055733e-41e0-4da2-ad7a-117372a42b88
   modified: 2026-11-17T16:34:18.848Z
 ---
+
+**Aktualne (4.12.2026):** domyślnie enhancer. 3.12 Jakub poprosił o „głos głębszy i czystszy, bez echa, jak kiedyś”, a 4.12 o rolkach z naturalnym głosem napisano „okropne audio jest… masz w skillu używać voice enhancera”. Licz C raz na całym nagraniu (`glos_c.py`), podbicie dołu dobierz LTAS-em (sesja 1.12: 3,5 dB). Poniżej historia.
 
 17.11.2026, po pierwszej wersji rolki IMG_0576 (głos przez Sidon + łańcuch radiowy) Jakub napisał: „za bardzo używasz voice enchancer ai (już kupiłem dobre mikrofony także bez tego, albo z dużo mniejszym filtrem też będzie super działać)”.
 
